@@ -1,0 +1,257 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星辰科技 - 让未来触手可及</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+            color: #1a1a2e;
+            line-height: 1.6;
+            background: #fafafa;
+        }
+
+        /* 导航栏 */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 1px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-links a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover { color: #667eea; }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+            padding: 10px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: inline-block;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(102,126,234,0.35);
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 120px 20px 80px;
+            background: linear-gradient(180deg, #f0f2ff 0%, #fafafa 100%);
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(102,126,234,0.12);
+            color: #667eea;
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        .hero h1 span {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        /* Features */
+        .features {
+            padding: 80px 60px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 60px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: #fff;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+        .feature-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+        .feature-card p {
+            color: #777;
+            font-size: 15px;
+        }
+
+        /* CTA */
+        .cta {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+        }
+        .cta h2 {
+            font-size: 40px;
+            margin-bottom: 16px;
+        }
+        .cta p {
+            font-size: 18px;
+            opacity: 0.85;
+            margin-bottom: 36px;
+        }
+        .cta .btn-primary {
+            background: #fff;
+            color: #667eea;
+            font-size: 18px;
+            padding: 14px 40px;
+        }
+        .cta .btn-primary:hover {
+            box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            nav { padding: 15px 20px; }
+            .nav-links { display: none; }
+            .hero h1 { font-size: 36px; }
+            .hero p { font-size: 16px; }
+            .features { padding: 60px 20px; }
+            .features h2 { font-size: 28px; }
+            .cta h2 { font-size: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">✨ 星辰科技</div>
+        <div class="nav-links">
+            <a href="#">首页</a>
+            <a href="#">产品</a>
+            <a href="#">关于</a>
+            <a href="#">联系</a>
+        </div>
+        <a href="#" class="btn-primary">免费试用</a>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-badge">🚀 2026 全新上线</div>
+        <h1>让未来<br><span>触手可及</span></h1>
+        <p>我们帮助企业快速搭建数字化平台，从零到上线，比想象中更简单。</p>
+        <a href="#" class="btn-primary">立即开始 →</a>
+    </section>
+
+    <section class="features">
+        <h2>为什么选择我们</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>极速交付</h3>
+                <p>7天内完成从设计到上线，你的想法我们帮你加速实现。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>精美设计</h3>
+                <p>不套模板，每个项目都是量身定制的视觉体验。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>安全可靠</h3>
+                <p>企业级安全防护，数据加密，让你高枕无忧。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>价格透明</h3>
+                <p>一口价，无隐藏费用。花小钱，办大事。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>全平台适配</h3>
+                <p>手机、平板、电脑，你的客户在哪都能完美浏览。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3>7×24 支持</h3>
+                <p>随时响应，技术问题不再是你的烦恼。</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2>准备好开始了吗？</h2>
+        <p>现在联系我们，免费获取方案咨询和报价</p>
+        <a href="#" class="btn-primary">免费咨询 →</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 星辰科技. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
